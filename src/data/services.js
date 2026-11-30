@@ -1,0 +1,16 @@
+import { Laptop, MonitorCog, Network, Router, ShieldCheck, Cctv, ServerCog, Printer, Headset, ClipboardCheck, CloudCog, Cloud } from 'lucide-react'
+
+export const services = [
+  { title: 'Desktop & Laptop Services', icon: Laptop, description: 'Diagnosis, hardware repair, upgrades and performance optimisation for business and home systems.', details: ['Computer troubleshooting', 'Hardware repair and upgrades', 'RAM and SSD upgrades', 'Laptop diagnostics'] },
+  { title: 'Windows Installation & OS Support', icon: MonitorCog, description: 'Reliable operating system installation, recovery and software configuration.', details: ['Windows installation', 'Driver installation', 'Software configuration', 'OS recovery'] },
+  { title: 'Network Setup & Configuration', icon: Network, description: 'Stable wired and wireless networks designed for offices and homes.', details: ['LAN and Wi-Fi setup', 'VLAN configuration', 'Network troubleshooting', 'Office networking'] },
+  { title: 'Router & Switch Setup', icon: Router, description: 'Professional configuration and expansion of your network devices.', details: ['Router configuration', 'Switch configuration', 'Wireless setup', 'Network expansion'] },
+  { title: 'Firewall & Security Configuration', icon: ShieldCheck, description: 'Practical network security and access control for connected environments.', details: ['Firewall configuration', 'Network security', 'Access control', 'Basic security hardening'] },
+  { title: 'CCTV Installation & Maintenance', icon: Cctv, description: 'CCTV planning, installation and remote viewing configuration.', details: ['Camera installation', 'NVR and DVR setup', 'Maintenance', 'Remote camera viewing'] },
+  { title: 'Server Setup & Maintenance', icon: ServerCog, description: 'Dependable server deployment, maintenance and troubleshooting support.', details: ['Server installation', 'Server configuration', 'Troubleshooting', 'Monitoring assistance'] },
+  { title: 'Printer Installation & Support', icon: Printer, description: 'Local and network printer setup with driver and connectivity assistance.', details: ['Printer installation', 'Network printer setup', 'Driver installation', 'Printer troubleshooting'] },
+  { title: 'On-site & Remote IT Support', icon: Headset, description: 'Flexible assistance wherever your technology needs attention.', details: ['Remote troubleshooting', 'On-site assistance', 'Desktop support', 'General IT support'] },
+  { title: 'AMC — Annual Maintenance', icon: ClipboardCheck, description: 'Proactive preventive maintenance to keep systems reliable throughout the year.', details: ['Preventive maintenance', 'Periodic inspection', 'Infrastructure maintenance', 'Business IT support'] },
+  { title: 'Azure Support', icon: CloudCog, description: 'Practical guidance for Microsoft Azure configuration and infrastructure support.', details: ['Azure assistance', 'Cloud configuration', 'Infrastructure assistance', 'Service troubleshooting'] },
+  { title: 'Cloud Support', icon: Cloud, description: 'Cloud setup and troubleshooting for simpler, connected operations.', details: ['Cloud setup assistance', 'Cloud troubleshooting', 'Infrastructure support', 'Basic configuration'] },
+]

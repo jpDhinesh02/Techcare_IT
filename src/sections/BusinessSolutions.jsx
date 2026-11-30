@@ -1,0 +1,8 @@
+import { Building2, Network, Server, ShieldCheck, Wrench, MonitorCog, ClipboardCheck, Cctv, Wifi, PackageCheck, Headset } from 'lucide-react'
+import SectionHeader from '../components/SectionHeader'
+import Button from '../components/Button'
+
+export default function BusinessSolutions({ full = false }) {
+  const items = [[Building2,'Office IT Setup','Ready-to-use workstations and infrastructure.'],[Network,'Network Infrastructure','Stable wired and wireless connectivity.'],[Server,'Server Infrastructure','Reliable server setup and maintenance.'],[ShieldCheck,'Firewall & Security','Practical network protection.'],[Wrench,'IT Maintenance','Proactive system care.'],[MonitorCog,'Managed IT Support','Responsive day-to-day assistance.'],[ClipboardCheck,'AMC Services','Scheduled preventive maintenance.'],[Cctv,'CCTV & Security','Camera and monitoring setup.'],[Wifi,'Wi-Fi Infrastructure','Coverage planning and optimisation.'],[PackageCheck,'Hardware Procurement','Support with appropriate hardware choices.'],[Headset,'IT Troubleshooting','Fast resolution of technical issues.']]
+  return <section className="section business-section"><div className="container"><div className="business-layout"><div><SectionHeader eyebrow="Business IT solutions" title="Technology That Keeps Your Business Running." text="We help businesses maintain reliable, secure and efficient IT infrastructure with responsive support and practical technology planning." /><Button to="/contact">Discuss Your IT Requirements</Button></div><div className="business-grid">{items.slice(0, full ? items.length : 8).map(([Icon,title,text]) => <article key={title} className="business-item"><Icon size={22} /><div><h3>{title}</h3><p>{text}</p></div></article>)}</div></div></div></section>
+}
